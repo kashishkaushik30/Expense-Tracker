@@ -56,6 +56,11 @@ Open the local URL shown in the terminal to view the application.
 * Add monthly expense statistics
 * Add charts for expense analysis
 
-## 👨‍💻 Author
+## Author
 
 **Kashish Kaushik**
+
+
+## 🚀 Live Demo
+
+(npx plugins add vercel/vercel-plugin)
